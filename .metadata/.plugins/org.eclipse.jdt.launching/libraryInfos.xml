@@ -13,4 +13,5 @@
         </endorsedDirs>
     </libraryInfo>
     <libraryInfo home="/usr/lib/jvm/java-21-openjdk" version="21.0.13.1"/>
+    <libraryInfo home="/usr/lib/jvm/java-27-openjdk" version="27.0.1.1"/>
 </libraryInfos>
